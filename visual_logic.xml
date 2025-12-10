@@ -1,0 +1,64 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <tab name="Init" type="InitTab" active="false" scrollx="20" scrolly="0" scale="0.9"></tab>
+  <tab name="New Tab" type="CommonTab" active="true" scrollx="19.59002337026095" scrolly="19.38499976525327" scale="0.8999999999999999">
+    <block xmlns="https://developers.google.com/blockly/xml" type="whenClicked" id="0tDoMfV|M.oR8R!`%@^3" inline="false" x="210" y="210">
+      <mutation xmlns="http://www.w3.org/1999/xhtml" adveventoptions="false" enableifmissed="false" useid="false"></mutation>
+      <field name="X_RAY">FALSE</field>
+      <field name="DOUBLE_CLICK">FALSE</field>
+      <field name="LEFT_BUTTON">TRUE</field>
+      <field name="MIDDLE_BUTTON">TRUE</field>
+      <field name="RIGHT_BUTTON">TRUE</field>
+      <value name="VALUE">
+        <shadow type="objectList" id="IHpIY+J-=v14v~0zul.b">
+          <field name="FIELDNAME">logo</field>
+        </shadow>
+      </value>
+      <statement name="DO">
+        <block type="zoomCameraToObject" id="wS_d8?,Q`^V|m+[TUMsL">
+          <mutation xmlns="http://www.w3.org/1999/xhtml" whenfinishedslot="false"></mutation>
+          <value name="OBJECT">
+            <shadow type="objectList" id="gwUc`67?vu+;#/7#JAL5">
+              <field name="FIELDNAME">logo</field>
+            </shadow>
+          </value>
+          <value name="DURATION">
+            <shadow type="math_number" id=",.T*V8GElr%GJnz8.81d">
+              <field name="NUM">1</field>
+            </shadow>
+          </value>
+        </block>
+      </statement>
+      <next>
+        <block type="whenClicked" id="L}r0E^Nf8Vuan!q{UvoG" inline="false">
+          <mutation xmlns="http://www.w3.org/1999/xhtml" adveventoptions="false" enableifmissed="false" useid="false"></mutation>
+          <field name="X_RAY">FALSE</field>
+          <field name="DOUBLE_CLICK">FALSE</field>
+          <field name="LEFT_BUTTON">TRUE</field>
+          <field name="MIDDLE_BUTTON">TRUE</field>
+          <field name="RIGHT_BUTTON">TRUE</field>
+          <value name="VALUE">
+            <shadow type="objectList" id="0}ue{qq/7@P9}~L7lT8`">
+              <field name="FIELDNAME">personaje </field>
+            </shadow>
+          </value>
+          <statement name="DO">
+            <block type="zoomCameraToObject" id="+o[SoxVN#R~q%dPMP|.6">
+              <mutation xmlns="http://www.w3.org/1999/xhtml" whenfinishedslot="false"></mutation>
+              <value name="OBJECT">
+                <shadow type="objectList" id="{,#eg9i`i6UymeetlA3p">
+                  <field name="FIELDNAME">personaje </field>
+                </shadow>
+              </value>
+              <value name="DURATION">
+                <shadow type="math_number" id="HM2Y]Pt9P0RsG(cj)3ll">
+                  <field name="NUM">1</field>
+                </shadow>
+              </value>
+            </block>
+          </statement>
+        </block>
+      </next>
+    </block>
+  </tab>
+  <editorsettings viewport-x="874.8" viewport-y="37" viewport-w="595.2" viewport-h="414" viewport-hidden="false" toolbox-library-mode="false" toolbox-minimized-mode="false"></editorsettings>
+</xml>
